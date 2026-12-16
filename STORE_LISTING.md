@@ -39,4 +39,5 @@ https://github.com/markyy8/tweet-views-back/blob/main/PRIVACY.md
 
 ## Assets
 - Icon 128×128: `extension/icons/icon128.png`
-- Screenshot 1280×800: `assets/store-screenshot-1280x800.png`
+- Screenshot 1280×800: `assets/store/screenshot-1280x800.png`
+- Small promo tile 440×280: `assets/store/tile-440x280.png` (`node scripts/store-tile.mjs`)
