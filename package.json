@@ -1,0 +1,16 @@
+{
+  "name": "tweet-views-back",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Puts the view count back on every post in your X (Twitter) timeline.",
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "icons": "node scripts/icons.mjs",
+    "zip": "node scripts/build.mjs --zip"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.66.0"
+  }
+}

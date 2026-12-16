@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <rect width="128" height="128" rx="28" fill="#1d9bf0"/>
+  <!-- X's original views icon (24x24), scaled and centered -->
+  <path transform="translate(20 20) scale(3.6667)" fill="#fff" d="M6 21H4V11h2zm4.66 0h-2V3h2zm4.67 0h-2v-7h2zM20 21h-2V8h2z"/>
+</svg>
