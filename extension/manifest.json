@@ -1,7 +1,7 @@
 {
   "manifest_version": 3,
   "name": "Tweet Views Back",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Puts the view count back on every post in your X (Twitter) timeline.",
   "homepage_url": "https://github.com/markyy8/tweet-views-back",
   "icons": {
@@ -10,6 +10,19 @@
     "48": "icons/icon48.png",
     "128": "icons/icon128.png"
   },
+  "action": {
+    "default_title": "Tweet Views Back",
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "32": "icons/icon32.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "permissions": [
+    "storage"
+  ],
   "content_scripts": [
     {
       "matches": [
@@ -22,6 +35,17 @@
       ],
       "run_at": "document_start",
       "world": "MAIN"
+    },
+    {
+      "matches": [
+        "https://x.com/*",
+        "https://twitter.com/*",
+        "https://pro.x.com/*"
+      ],
+      "js": [
+        "toggle.js"
+      ],
+      "run_at": "document_start"
     }
   ],
   "browser_specific_settings": {

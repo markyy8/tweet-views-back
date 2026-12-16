@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Tweet Views Back
 // @namespace    https://github.com/markyy8/tweet-views-back
-// @version      1.0.0
+// @version      1.1.0
 // @description  Puts the view count back on every post in your X (Twitter) timeline.
 // @author       markyy8
 // @homepageURL  https://github.com/markyy8/tweet-views-back

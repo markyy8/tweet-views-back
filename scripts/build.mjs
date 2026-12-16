@@ -38,6 +38,9 @@ mkdirSync('userscript', { recursive: true });
 writeFileSync('userscript/tweet-views-back.user.js', header + src);
 console.log(`Built v${version}: extension/content.js, userscript/tweet-views-back.user.js`);
 
+// Everything the packaged extension needs (keep in sync with manifest.json).
+const EXTENSION_FILES = ['manifest.json', 'content.js', 'toggle.js', 'popup.html', 'popup.js', 'icons'];
+
 if (process.argv.includes('--zip')) {
   mkdirSync('dist', { recursive: true });
   const out = resolve(`dist/tweet-views-back-${version}.zip`);
@@ -45,9 +48,9 @@ if (process.argv.includes('--zip')) {
   if (process.platform === 'win32') {
     // Windows' own bsdtar writes .zip files; GNU tar (Git Bash) cannot.
     const tar = `${process.env.SystemRoot}\\System32\\tar.exe`;
-    execFileSync(tar, ['-a', '-c', '-f', out, 'manifest.json', 'content.js', 'icons'], { cwd: 'extension', stdio: 'inherit' });
+    execFileSync(tar, ['-a', '-c', '-f', out, ...EXTENSION_FILES], { cwd: 'extension', stdio: 'inherit' });
   } else {
-    execFileSync('zip', ['-r', '-q', out, '.'], { cwd: 'extension', stdio: 'inherit' });
+    execFileSync('zip', ['-r', '-q', out, ...EXTENSION_FILES], { cwd: 'extension', stdio: 'inherit' });
   }
   console.log(`Packed ${out}`);
 }

@@ -26,6 +26,7 @@ X is rolling out a change that hides the view count on posts in your feed. The n
 - ⚡ **No extra requests.** It reads the view counts X already sends to your browser.
 - 🔒 **No data collection.** Nothing is stored, tracked or sent anywhere.
 - 🪶 **Tiny.** One file of plain JavaScript, about 200 lines, with no dependencies. [Read it](src/tweet-views-back.js).
+- 🎚️ **On/off switch.** Click the extension icon to hide or show views instantly, no reload.
 - 🌍 **Your language.** Numbers are formatted like X does (`12.3K`, `1.2M`) in your locale.
 
 ## Install

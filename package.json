@@ -1,6 +1,6 @@
 {
   "name": "tweet-views-back",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
   "description": "Puts the view count back on every post in your X (Twitter) timeline.",
   "license": "MIT",
